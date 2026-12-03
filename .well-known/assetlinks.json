@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.gashu.kabureki",
+      "sha256_cert_fingerprints": [
+        "FF:64:C0:4C:10:A6:2D:6A:04:46:93:76:84:FC:BA:3C:BE:E8:48:A3:70:43:86:6D:E5:4F:A6:6F:54:29:AB:55"
+      ]
+    }
+  }
+]
